@@ -1,16 +1,14 @@
 <!DOCTYPE html>
 <!--
   Saathi — Privacy Policy
-  Updated 2026-11-27 for DT IT Solutions Private Limited (1.4.1: analytics, attribution, sign-in security).
+  Updated 2026-12-19 for DT IT Solutions Private Limited (1.4.2: Saathi Plus, no coins, no ads, deletion hold, notifications).
   Changes in this revision:
-   - §2.1 adds the Cloudflare Turnstile security check that may load during sign-in.
-   - §2.4 reading activity: what the product analytics provider is told about an article.
-   - §2.13 reward videos may be switched on or off; the AdMob text applies when they are on.
-   - §2.14 new: PostHog product analytics and Linkrunner install attribution, with Apple's SKAdNetwork report.
-   - §5 adds PostHog, Linkrunner and Cloudflare; §6 and §7 cover those records and how long they are kept.
-   - §13 advertising ID (Android) covers AdMob and Linkrunner, with the reset and deletion remedies.
-   - §14 reward videos stay the only ads inside the App, and none appear when they are off.
-  Previous revision 2026-11-18 (1.4.0: coins and reward videos): see git history.
+   - §2.9 notifications from our server and the push token (1.4.2 onward).
+   - §2.12 Saathi Plus and one-time purchases; coins and referral codes only in versions before 1.4.2.
+   - §2.13 reward videos (AdMob) only in versions before 1.4.2; 1.4.2 has no ads and no ad software.
+   - §2.14 new named actions; on iPhone, from 1.4.2, Linkrunner reads no IDFA, no vendor identifier and no SKAdNetwork.
+   - §3, §5, §6, §7, §13, §14 brought in line; §9 7-day deletion hold and the one-way record kept after deletion.
+  Previous revision 2026-11-27 (1.4.1: analytics, attribution, sign-in security): see git history.
   IMPORTANT: Have this reviewed by a qualified lawyer (India DPDP Act 2023).
 -->
 <html lang="en">
@@ -305,7 +303,7 @@
       <div class="sub">How we collect, use, and protect your information</div>
       <div class="meta">
         <span><b>Effective date:</b> 26 May 2026</span>
-        <span><b>Last updated:</b> 27 November 2026</span>
+        <span><b>Last updated:</b> 19 December 2026</span>
         <span><b>Publisher:</b> DT IT Solutions Private Limited</span>
       </div>
     </div>
@@ -444,11 +442,16 @@
         Google address, which receives only your device&rsquo;s IP address. When the App checks for updates, it sends
         your device type and app version to our app delivery provider, Expo.</p>
 
-      <h3>2.9 Reminders</h3>
+      <h3>2.9 Reminders and notifications</h3>
       <p>You can turn on optional reminders: the daily shloka, festival reminders (on the day and the evening before),
-        and Sankalp reminders. All reminders are scheduled on your device. To schedule festival reminders, the App
-        downloads the list of upcoming festivals from our server. Your reminder choices and times are stored on your
-        device. We do not send push notifications from our servers and do not collect push notification tokens.</p>
+        and Sankalp reminders. These are scheduled on your device. To schedule festival reminders, the App downloads the
+        list of upcoming festivals from our server. Your reminder choices and times are stored on your device.</p>
+      <p>From version 1.4.2, if you are signed in and allow notifications on your phone, we also store a
+        <strong>notification token</strong> for that phone, with your app language and time zone, so that our server can
+        send you notifications such as the day&rsquo;s tithi, festivals and practice reminders. They are delivered
+        through Expo and then Apple or Google. We keep a record of the notifications sent to you so that the App can
+        show them in your notification list. You can turn each kind off in the App, or turn off all notifications in
+        your phone&rsquo;s settings. The token is removed when you sign out. Guests are never registered for this.</p>
 
       <h3>2.10 Data kept on your device</h3>
       <p>The App stores some data on your phone, including your japa count, the home-screen japa widget, reminder
@@ -464,31 +467,33 @@
         personalised commentary require you to sign in. If you later create an account, your guest activity moves to
         that account. Guest data is deleted automatically after 30 days of inactivity.</p>
 
-      <h3>2.12 Coins, purchases and referral codes</h3>
-      <p>Saathi has an in-app wallet of coins. You can buy coin packs, earn coins by choosing to watch a short video,
-        or get coins when a friend you invite creates their kundali. Coins are spent on optional extras such as
-        detailed answers and some kundali reports.</p>
-      <p>Purchases are made through the App Store or Google Play; Apple or Google takes the payment and we never see
-        or store your card, UPI or bank details. We use RevenueCat to check that a purchase is genuine and to add the
-        coins to your wallet; RevenueCat receives your Saathi account ID, the product you bought and the
-        store&rsquo;s purchase record (receipt or purchase token), plus basic device details such as the device model
-        and app version.</p>
-      <p>We keep a history of your coins: what you bought, earned and spent, and when. If you use a referral code, we
-        record which account invited which account so both coins can be credited; the person who invited you sees
+      <h3>2.12 Saathi Plus, purchases and coins</h3>
+      <p>You can buy the Saathi Plus membership and one-time items such as the Detailed Kundali. Purchases are made
+        through the App Store or Google Play; Apple or Google takes the payment and we never see or store your card, UPI
+        or bank details. We use RevenueCat to check that a purchase is genuine and to unlock what you bought. RevenueCat
+        receives your Saathi account ID, the product you bought and the store&rsquo;s purchase record (receipt or
+        purchase token), plus basic device details such as the device model and app version.</p>
+      <p>We keep a record of your plan (which plan, when it started, when it renews or ends, and whether it was
+        cancelled or refunded), your one-time purchases and which kundali each was used for, and how many questions,
+        detailed answers and reports you have used, so that we can apply the limits of your plan.</p>
+      <p><strong>App versions before 1.4.2</strong> have a wallet of coins instead. In those versions you can buy coin
+        packs, earn coins by choosing to watch a short video, or get coins when a friend you invite creates their
+        kundali. We keep a history of those coins: what you bought, earned and spent, and when. If you used a referral
+        code, we recorded which account invited which account so both could be credited; the person who invited you sees
         only how many friends joined, not your name.</p>
 
-      <h3>2.13 Optional reward videos</h3>
-      <p>Reward videos are optional and may be switched on or off from time to time. When they are on, the following
-        applies:</p>
-      <p>Saathi shows an ad only when you choose to watch a short video for free coins. No other ads appear anywhere
-        in the App. These videos come from Google AdMob, and Google&rsquo;s ad software starts only when you tap
-        &ldquo;Watch video&rdquo;. When it runs, Google collects your IP address (which can show your approximate
-        location), the device&rsquo;s advertising identifier, information about the ads you see and how you interact
-        with them, and app performance data, to show the video, measure it and prevent fraud. We send Google your
-        Saathi account ID with each video so our server can confirm you finished it and credit the coins.</p>
+      <h3>2.13 Reward videos in older versions</h3>
+      <p><strong>From version 1.4.2, Saathi shows no advertisements and contains no advertising software.</strong> The
+        rest of this section applies only to versions before 1.4.2, and only while reward videos are switched on.</p>
+      <p>In those versions, Saathi shows an ad only when you choose to watch a short video for free coins. These videos
+        come from Google AdMob, and Google&rsquo;s ad software starts only when you tap &ldquo;Watch video&rdquo;. When
+        it runs, Google collects your IP address (which can show your approximate location), the device&rsquo;s
+        advertising identifier, information about the ads you see and how you interact with them, and app performance
+        data, to show the video, measure it and prevent fraud. We send Google your Saathi account ID with each video so
+        our server can confirm you finished it and credit the coins.</p>
       <p>Where the law requires it (for example in the EU, UK, Switzerland and some US states), Google&rsquo;s consent
         form asks for your choice first, and you can change it any time from Profile, Ad privacy choices. On iPhone,
-        the App asks for tracking permission the first time you tap &ldquo;Watch video&rdquo;; if you say no, the
+        those versions ask for tracking permission the first time you tap &ldquo;Watch video&rdquo;; if you say no, the
         videos still work without your advertising identifier. You can reset or delete your advertising identifier in
         your phone&rsquo;s settings, or simply never watch a video, in which case no ad data is collected.
         Google&rsquo;s privacy policy:
@@ -501,10 +506,11 @@
         <strong>Linkrunner</strong> for working out which link or advertisement led to an install. Both start when you
         open the App, whether you are signed in or using Saathi as a guest.</p>
       <p>We send them a short, fixed list of named actions &mdash; for example: the App was opened; an account was
-        created; a kundali was created; a question was asked; a report was unlocked; a reward video was watched; coins
-        were bought; an article was opened; an account was deleted. With each action we send only counts, yes/no flags
-        and short labels, such as your app language, whether you are a guest, whether a kundali had a birth time, how
-        many coins were spent, which coin pack was bought, which practice you logged, and the general subject of a
+        created; a kundali was created; a question was asked; a report was made; the Saathi Plus screen was opened; a
+        plan was bought; a limit was reached; a notification was opened; an article was opened; an account was deleted
+        (and, in versions before 1.4.2, a reward video was watched or coins were bought). With each action we send only counts, yes/no flags
+        and short labels, such as your app language, whether you are a guest, whether a kundali had a birth time, which
+        plan was chosen (monthly or annual), which practice you logged, and the general subject of a
         check-in (for example health or work).</p>
       <p>We also record which screen of the App you are on, as the screen&rsquo;s name in the App&rsquo;s own menu
         structure (for example &ldquo;the birth-chart matching screen&rdquo;), never the web address or any identifier
@@ -521,13 +527,13 @@
         therefore holds no IP address for you and no location derived from one.</p>
       <p>Linkrunner does record your IP address, from which an approximate location (country, region and city) can be
         worked out. Linkrunner additionally reads the advertising and device identifiers the platform gives it
-        &mdash; on Android the advertising ID, the Android ID, the App Set ID and the Google Play install referrer;
-        on iPhone the vendor identifier and Apple&rsquo;s attribution token. On iPhone, Linkrunner is configured not
-        to use the advertising identifier (IDFA) at all and never shows a tracking prompt of its own; it uses
-        Apple&rsquo;s privacy-preserving SKAdNetwork instead. Through SKAdNetwork, Apple sends a copy of its
-        install-attribution report to Linkrunner (linkrunner-skan.com). That report comes from Apple, and no
-        advertising identifier is used for it.</p>
-      <p>When you buy coins, our purchase provider RevenueCat tells Linkrunner from our server that a purchase
+        &mdash; on Android the advertising ID, the Android ID, the App Set ID and the Google Play install referrer.
+        On iPhone, Linkrunner is configured never to use the advertising identifier (IDFA) and never shows a tracking
+        prompt. From version 1.4.2 it also runs in a privacy mode on iPhone: it does not read the vendor identifier and
+        does not use Apple&rsquo;s SKAdNetwork. iPhone versions before 1.4.2 let it read the vendor identifier and
+        Apple&rsquo;s attribution token, and use SKAdNetwork, through which Apple sends a copy of its own
+        install-attribution report to Linkrunner (linkrunner-skan.com) without any advertising identifier.</p>
+      <p>When you buy something in Saathi, our purchase provider RevenueCat may tell Linkrunner that a purchase
         happened, so we can see whether a campaign paid for itself. Linkrunner may pass attribution information,
         including the identifiers above and the approximate location worked out from your IP address, back to the
         advertising network that showed you our advertisement, so that network can match the install to its own
@@ -555,14 +561,14 @@
           articles and temple discovery;</li>
         <li>personalise guidance using your profile and the context of your past conversations, and keep conversation
           memory;</li>
-        <li>schedule the reminders you turn on;</li>
+        <li>schedule the reminders you turn on and send the notifications you allow;</li>
         <li>understand which articles are read, to improve and recommend content;</li>
         <li>ask for your consent before sending your information to the AI providers in Section 4, and let you withdraw
           it at any time;</li>
         <li>improve scripture retrieval using the feedback you give;</li>
-        <li>use your purchase and coin records to credit coins, show your wallet and coin history and handle refunds,
-          and use reward video events (verified by Google AdMob) to credit reward coins and enforce the daily
-          limit;</li>
+        <li>use your purchase and usage records to unlock what you bought, apply the limits of your plan and handle
+          refunds (and, in versions before 1.4.2, to credit coins, show your wallet and confirm reward videos with
+          Google AdMob);</li>
         <li>measure how the App is used, and which of our own links and advertisements bring people to Saathi, so we
           can improve the App and judge our marketing (Section 2.14);</li>
         <li>monitor, diagnose and fix technical problems, keep the App secure, and prevent abuse of our SMS service;</li>
@@ -656,19 +662,21 @@
           </tr>
           <tr>
             <td>Apple and Google</td>
-            <td>In-app purchase payments through the App Store and Google Play</td>
-            <td>Payment details, which Apple or Google handle directly; we never see them</td>
+            <td>In-app purchase and subscription payments through the App Store and Google Play; delivery of notifications
+              to your phone</td>
+            <td>Payment details, which Apple or Google handle directly; we never see them. For notifications, your
+              phone&rsquo;s notification token and the message</td>
           </tr>
           <tr>
             <td>RevenueCat</td>
-            <td>Purchase validation and coin credits</td>
+            <td>Checking purchases and subscriptions (and coin credits in versions before 1.4.2)</td>
             <td>Your Saathi account ID, the product you bought, the store&rsquo;s purchase record and basic device
               details</td>
           </tr>
           <tr>
-            <td>Google AdMob</td>
+            <td>Google AdMob (versions before 1.4.2 only)</td>
             <td>Optional reward videos, when they are switched on (and only when you tap &ldquo;Watch
-              video&rdquo;)</td>
+              video&rdquo;). Not used from version 1.4.2</td>
             <td>IP address, advertising identifier, ad interaction and app performance data, and your Saathi account
               ID, as described in Section 2.13</td>
           </tr>
@@ -683,11 +691,10 @@
             <td>Linkrunner (United States)</td>
             <td>Install attribution &mdash; which link or advertisement brought you to Saathi</td>
             <td>Sign-up and first-kundali events only, your Saathi account ID, device and advertising
-              identifiers, the install referrer, and IP information, as described in Section 2.14; coin purchases
-              reach it from our server through RevenueCat, not from the App; it may
-              pass attribution information on to the advertising network that showed our advertisement. On iPhone,
-              Apple&rsquo;s SKAdNetwork also sends it a copy of Apple&rsquo;s install-attribution report
-              (linkrunner-skan.com), for which no advertising identifier is used</td>
+              identifiers where the platform gives them, the install referrer, and IP information, as described in
+              Section 2.14; purchases may reach it through RevenueCat, not from the App; it may pass attribution
+              information on to the advertising network that showed our advertisement. On iPhone from version 1.4.2 it
+              reads no advertising or vendor identifier</td>
           </tr>
           <tr>
             <td>Anthropic</td>
@@ -711,8 +718,9 @@
           </tr>
           <tr>
             <td>Expo (EAS)</td>
-            <td>App builds and app update delivery</td>
-            <td>Device type and app version</td>
+            <td>App builds, app update delivery, and sending notifications</td>
+            <td>Device type and app version; for notifications, your phone&rsquo;s notification token and the
+              message</td>
           </tr>
           <tr>
             <td>Cloud hosting provider</td>
@@ -731,9 +739,10 @@
         other providers, including our AI providers and RevenueCat (for purchase validation), process data in the
         United States. Our product analytics provider PostHog receives data on its United States cloud service (it is
         configured not to store your IP address, and no location is worked out from it), and our attribution provider
-        Linkrunner is a United States company; data sent to either leaves India. Google
-        AdMob, which provides the optional reward videos, processes data on Google&rsquo;s
-        servers, which may be outside India. The sign-in security check (Cloudflare Turnstile) runs on
+        Linkrunner is a United States company; data sent to either leaves India. In app
+        versions before 1.4.2, Google AdMob, which provides the optional reward videos, processes data on Google&rsquo;s
+        servers, which may be outside India. Notifications pass through Expo, Apple and Google, whose servers may also
+        be outside India. The sign-in security check (Cloudflare Turnstile) runs on
         Cloudflare&rsquo;s global network. Where your data is transferred
         outside India, we take steps to keep it protected in line with this policy and applicable law.</p>
 
@@ -748,7 +757,10 @@
         <li>the one-way hash of a mobile number in our SMS logs is kept for a limited period to prevent abuse, and is
           not linked to your account;</li>
         <li>diagnostic data is kept for a limited period for debugging and security;</li>
-        <li>coin history is kept while your account exists and is deleted with it;</li>
+        <li>plan, purchase and usage records, notification records, and any coin history from older versions, are kept
+          while your account exists and are deleted with it;</li>
+        <li>from version 1.4.2, an account you delete in the App is kept for 7 days before it is deleted for good, and a
+          one-way record of its mobile number or email is kept afterwards (Section 9);</li>
         <li>store purchase records may also be kept by Apple, Google and RevenueCat as their own policies and the law
           require;</li>
         <li>product analytics and attribution records are kept by PostHog and Linkrunner under their own retention
@@ -793,10 +805,20 @@
             Apple, write from the email address linked to that account.</li>
         </ul>
       </div>
+      <p><strong>7 days to change your mind (from version 1.4.2).</strong> When you delete your account in the App, we
+        sign you out on every phone and hide the account at once, and we keep it for 7 days. If you sign in again within
+        those 7 days, the account is restored as it was. After that it is deleted for good. If you want it deleted
+        sooner, write to us.</p>
       <p>We action verified requests within a reasonable period. Deleting your account removes your profile, birth
         details, conversations, practice logs, Sankalp, reading activity, saved articles and kundali profiles.</p>
-      <p>Deleting your account also deletes your coin balance. Unused coins can&rsquo;t be refunded or moved to another
-        account.</p>
+      <p><strong>Deleting your account does not cancel a Saathi Plus subscription.</strong> Please cancel it in your App
+        Store or Google Play account first. Deleting your account also deletes your plan, purchase and usage records with
+        us, and any coins from older versions. If you have unused coins that you bought, write to us before you delete
+        your account.</p>
+      <p><strong>What we keep after deletion.</strong> So that free offers for new accounts can&rsquo;t be claimed again
+        and again, we keep a one-way coded record (a salted hash) of the mobile number and email of a deleted account. It
+        holds no name, no account ID and no other detail, we can&rsquo;t read the number or email back from it, and we use
+        it only to check whether a new account has already had those free offers.</p>
       <p>If you use Saathi <strong>as a guest</strong>, your data is not linked to a mobile number or email. It is
         removed when you delete it in the App, and deleted automatically after 30 days of inactivity.</p>
 
@@ -844,21 +866,21 @@
           </tr>
           <tr>
             <td>Location (while in use)</td>
-            <td>To provide accurate panchang data and find temples near you</td>
+            <td>To provide accurate panchang and muhurat timings and find temples near you</td>
           </tr>
           <tr>
             <td>Notifications</td>
-            <td>To show the reminders you choose: daily shloka, festivals and Sankalp</td>
+            <td>To show the reminders and notifications you choose, such as the daily shloka, festivals and Sankalp</td>
           </tr>
           <tr>
-            <td>Tracking (iPhone only)</td>
-            <td>Asked the first time you tap &ldquo;Watch video&rdquo;, never at launch, and optional. It is asked for
-              the reward videos only; our analytics and attribution providers never ask for it</td>
+            <td>Tracking (iPhone, versions before 1.4.2 only)</td>
+            <td>Never asked from version 1.4.2. In older versions it is asked the first time you tap &ldquo;Watch video&rdquo;, never at launch, and is optional. It is asked
+              for the reward videos only; our analytics and attribution providers never ask for it</td>
           </tr>
           <tr>
             <td>Advertising ID (Android)</td>
-            <td>Used by Google AdMob for reward videos (when on) and by Linkrunner to work out which link or
-              advertisement brought you to Saathi (Section 2.14). You can reset or delete your advertising ID in your
+            <td>Used by Linkrunner to work out which link or advertisement brought you to Saathi (Section 2.14) and, in
+              versions before 1.4.2, by Google AdMob for reward videos (when on). You can reset or delete your advertising ID in your
               phone&rsquo;s settings. Deleting your account removes the records we hold under your account ID</td>
           </tr>
         </tbody>
@@ -872,12 +894,12 @@
         <li>We do not collect payment-card or bank-account information.</li>
         <li>We never use your conversations, kundali, birth details, religious beliefs or practice logs for
           advertising.</li>
-        <li>When reward videos are switched on, they are the only advertisements shown inside Saathi, served by
-          Google AdMob as described above; when they are off, no advertisements appear at all. We do measure which of
+        <li>From version 1.4.2 we show no advertisements inside Saathi. In older versions, the only advertisements are
+          the optional reward videos described in Section 2.13. We do measure which of
           our own advertisements and links bring people to Saathi, as described in Section 2.14.</li>
         <li>We do not record your screen, and apart from the name of the screen you are on we do not
           automatically capture your taps or what you type.</li>
-        <li>We do not send push notifications from our servers.</li>
+        <li>We do not send notifications unless you allow them on your phone, and you can turn them off at any time.</li>
         <li>We do not knowingly collect data from children under 18.</li>
       </ul>
 
@@ -918,7 +940,7 @@
   <footer>
     <div class="wrap">
       &copy; 2026 <b>DT IT Solutions Private Limited</b>. All rights reserved.<br>
-      Saathi — Privacy Policy &middot; Last updated 27 November 2026
+      Saathi — Privacy Policy &middot; Last updated 19 December 2026
     </div>
   </footer>
 
