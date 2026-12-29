@@ -303,7 +303,7 @@
       <div class="sub">How we collect, use, and protect your information</div>
       <div class="meta">
         <span><b>Effective date:</b> 26 May 2026</span>
-        <span><b>Last updated:</b> 28 December 2026</span>
+        <span><b>Last updated:</b> 29 December 2026</span>
         <span><b>Publisher:</b> DT IT Solutions Private Limited</span>
       </div>
     </div>
@@ -531,8 +531,8 @@
         worked out. Linkrunner additionally reads the advertising and device identifiers the platform gives it
         &mdash; on Android the advertising ID, the Android ID, the App Set ID and the Google Play install referrer.
         On iPhone, Linkrunner is configured never to use the advertising identifier (IDFA) and never shows a tracking
-        prompt. From version 1.4.2 it also runs in a privacy mode on iPhone: it does not read the vendor identifier and
-        does not use Apple&rsquo;s SKAdNetwork. iPhone versions before 1.4.2 let it read the vendor identifier and
+        prompt. In version 1.4.2 it also ran in a privacy mode on iPhone: it did not read the vendor identifier and
+        did not use Apple&rsquo;s SKAdNetwork. All other iPhone versions, including 1.4.3 and later, let it read the vendor identifier and
         Apple&rsquo;s attribution token, and use SKAdNetwork, through which Apple sends a copy of its own
         install-attribution report to Linkrunner (linkrunner-skan.com) without any advertising identifier.</p>
       <p>When you buy something in Saathi, our purchase provider RevenueCat may tell Linkrunner that a purchase
@@ -695,8 +695,8 @@
             <td>Sign-up and first-kundali events only, your Saathi account ID, device and advertising
               identifiers where the platform gives them, the install referrer, and IP information, as described in
               Section 2.14; purchases may reach it through RevenueCat, not from the App; it may pass attribution
-              information on to the advertising network that showed our advertisement. On iPhone from version 1.4.2 it
-              reads no advertising or vendor identifier</td>
+              information on to the advertising network that showed our advertisement. On iPhone it never
+              reads the advertising identifier (IDFA); in version 1.4.2 it also read no vendor identifier</td>
           </tr>
           <tr>
             <td>Anthropic</td>
@@ -945,7 +945,7 @@
   <footer>
     <div class="wrap">
       &copy; 2026 <b>DT IT Solutions Private Limited</b>. All rights reserved.<br>
-      Saathi — Privacy Policy &middot; Last updated 28 December 2026
+      Saathi — Privacy Policy &middot; Last updated 29 December 2026
     </div>
   </footer>
 
